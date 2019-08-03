@@ -1,1 +1,1 @@
-Welcome to the sSnthoma wiki!
+Welcome to the Sinthoma wiki!
